@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "handlebars": "^4.7.9",
+    "inquirer": "^13.4.1",
+    "nodemailer": "^8.0.5"
+  },
+  "type": "module"
+}
